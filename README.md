@@ -153,6 +153,16 @@ Multimodal learning, deepfake detection, agentic AI, MCP and sustainable computi
 
 ## 🚀 Featured Projects
 
+### Inquisia – AI-Powered Research Discovery Platform
+
+An intelligent platform designed to help users explore research interests and discover relevant research directions.
+
+**Technology Stack:** React, TypeScript, Python, FastAPI, AI/LLM
+
+- 🌐 **Live Demo:** [inquisia.vercel.app](https://inquisia.vercel.app)
+- 💻 **GitHub:** [View Repository](https://github.com/Afiroj313501)
+
+
 > Explore my projects to see how I apply full-stack engineering, AI and research to practical problems.
 
 <table>
